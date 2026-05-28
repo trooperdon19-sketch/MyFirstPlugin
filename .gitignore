@@ -1,0 +1,29 @@
+# Build output
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+
+# JUCE and plugin artefacts
+*_artefacts/
+*.vst3/
+*.component/
+*.aaxplugin/
+*.app/
+
+# IDE/editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Compiler output
+*.o
+*.obj
+*.a
+*.lib
+*.dylib
+*.so
+*.dll
+*.exe
